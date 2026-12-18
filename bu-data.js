@@ -26,12 +26,13 @@ const art=[
 const modules=[
 ['Shop','shop.html','bu-newproduct-black-lace-detail-v4.webp','Browse the fashion catalogue'],
 ['Art Gallery','art.html','bu-art-artwork-27.webp','Explore curated art and museum studies'],
-['Game House','worlds.html#games',null,'Phase 4 · planned'],
-['Reality Show','worlds.html#show',null,'Phase 4 · planned'],
-['AI Characters','worlds.html#characters',null,'Phase 5 · planned'],
-['Creative Lab','worlds.html#create',null,'Phase 5 · planned'],
+['Game House','play.html','p45-game-campaign-02.webp','Three original mini-games'],
+['Reality Show','show.html','p45-show-campaign.webp','Interactive runway competition'],
+['AI Characters','characters.html','p45-aanya.svg','Four fictional creative companions'],
+['Creative Lab','studio.html','bu-newproduct-black-elegance-fashion.webp','Campaign brief and prompt builder'],
 ['Wellness','guide.html','bu-newproduct-lingerie-fit-guide.webp','Fit and care guide'],
-['My Universe','saved.html',null,'Your saved collections']
+['My Universe','saved.html',null,'Your saved collections'],
+['Rewards','rewards.html',null,'Collect points, badges and levels']
 ];
 
 // Phase 2–3 gallery expansion
@@ -39,3 +40,7 @@ art.push(...[{"id": "a-source-02", "title": "Classical Figure Study Sheet", "cat
 const alternateImages={"p-signature": ["bu-newproduct-black-lace-collection.webp", "bu-newproduct-blxcked-lace-detail.webp"], "p-boutique": ["bu-newproduct-blxcked-boutique-editorial.webp"], "p-comfort": ["bu-newproduct-blxcked-everyday-comfort.webp"], "p-runway": ["bu-newproduct-blxcked-runway.webp"], "p-newlace": ["bu-newproduct-new-lace-boutique-ad.webp"], "p-pink": ["bu-newproduct-pink-lace-collection.webp"], "p-royal": ["bu-newproduct-royal-palace-detail.webp"]};
 products.push({"id": "p-balance", "title": "Partner Balance Campaign", "category": "Everyday", "image": "bu-newproduct-partner-yoga-balance.webp", "description": "A partner balance and movement-inspired lifestyle campaign.", "type": "product", "sizes": ["ONE SIZE"]});
 for (const p of products) p.images = [p.image,...(alternateImages[p.id]||[])];
+
+products.find(p=>p.id==='p-pink').images.push('bu-newproduct-pink-lace-collection-ad.webp');
+products.push({id:'p-fit-guide',title:'Fit Comparison Guide',category:'Everyday',image:P+'fit-guide-detail.webp',images:[P+'fit-guide-detail.webp'],description:'Illustrated fashion fit comparison; check garment measurements independently.',type:'product',sizes:['ONE SIZE']});
+products.push({id:'p-runway-campaign',title:'Runway Campaign',category:'Signature',image:'p45-show-campaign.webp',images:['p45-show-campaign.webp','p45-game-campaign-02.webp'],description:'Fashion show campaign concept and styling reference.',type:'product',sizes:['ONE SIZE']});

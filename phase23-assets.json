@@ -422,5 +422,69 @@
     "sha": "76d45fe4103a4d7d5bea96800d7bc141b557ffb1",
     "bytes": 164466,
     "review": "visual selection; original source retained; rights not independently verified"
+  },
+  {
+    "repo": "Game-",
+    "source_path": "innerwear-campaign-02.webp",
+    "file": "p45-game-campaign-02.webp",
+    "sha": "7967a301ec789c8e3c8b965f104d4577f539c4cb",
+    "bytes": 58644,
+    "review": "visual review; rights not independently verified"
+  },
+  {
+    "repo": "New-show-",
+    "source_path": "black-ed-campaign.webp",
+    "file": "p45-show-campaign.webp",
+    "sha": "5921589842583e67a2c191cf7939b05b9dcc9bbe",
+    "bytes": 165520,
+    "review": "visual review; rights not independently verified"
+  },
+  {
+    "repo": "Riz-",
+    "source_path": "aanya.svg",
+    "file": "p45-aanya.svg",
+    "sha": "4d9a9bff02ad964b1f1db18d658fef26eca6f4fb",
+    "bytes": 1158,
+    "review": "visual review; rights not independently verified"
+  },
+  {
+    "repo": "Riz-",
+    "source_path": "kabir.svg",
+    "file": "p45-kabir.svg",
+    "sha": "62a227d7fea99a81ffa7aaab1c9a6cf981a974c7",
+    "bytes": 1175,
+    "review": "visual review; rights not independently verified"
+  },
+  {
+    "repo": "Riz-",
+    "source_path": "mira.svg",
+    "file": "p45-mira.svg",
+    "sha": "7a11f60894fa43f57a425d13f24cd66d336fdf4c",
+    "bytes": 1185,
+    "review": "visual review; rights not independently verified"
+  },
+  {
+    "repo": "Riz-",
+    "source_path": "zoya.svg",
+    "file": "p45-zoya.svg",
+    "sha": "13c86c1b713ca7b843c7cd5cf0f0cac22b83d9fe",
+    "bytes": 1180,
+    "review": "visual review; rights not independently verified"
+  },
+  {
+    "repo": "New-product-",
+    "source_path": "fit-guide-detail.webp",
+    "file": "bu-newproduct-fit-guide-detail.webp",
+    "sha": "8f4a0e236172a3e8c52d402e5da3e081a2c75684",
+    "bytes": 139962,
+    "review": "visual review; rights not independently verified"
+  },
+  {
+    "repo": "New-product-",
+    "source_path": "pink-lace-collection-ad.webp",
+    "file": "bu-newproduct-pink-lace-collection-ad.webp",
+    "sha": "98c5fff74a6d8268da8a83684333f304f3691bf8",
+    "bytes": 174396,
+    "review": "visual review; rights not independently verified"
   }
 ]
