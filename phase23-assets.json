@@ -486,5 +486,637 @@
     "sha": "98c5fff74a6d8268da8a83684333f304f3691bf8",
     "bytes": 174396,
     "review": "visual review; rights not independently verified"
+  },
+  {
+    "repo": "Art-",
+    "source_path": "artwork-01.webp",
+    "file": "bu6-000-art-artwork-01.webp",
+    "sha": "725652a3279b9997488eb16bb6b50030bfc1f612",
+    "bytes": 92612,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-",
+    "source_path": "artwork-04.webp",
+    "file": "bu6-001-art-artwork-04.webp",
+    "sha": "a1264e3cef7a03121af1f572a8f82aa5d49fcb89",
+    "bytes": 111620,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-",
+    "source_path": "artwork-05.webp",
+    "file": "bu6-002-art-artwork-05.webp",
+    "sha": "2d7124bf42c7f50e16aee7aeda67a312eeec0ad7",
+    "bytes": 109050,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-",
+    "source_path": "artwork-06.webp",
+    "file": "bu6-003-art-artwork-06.webp",
+    "sha": "6c586afe242f5671a2251730edfb0d37861c0e50",
+    "bytes": 71584,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-",
+    "source_path": "artwork-11.webp",
+    "file": "bu6-005-art-artwork-11.webp",
+    "sha": "dff26643bd8d5b81d79e55e2f43973e9ed3fce4d",
+    "bytes": 105996,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-",
+    "source_path": "artwork-12.webp",
+    "file": "bu6-006-art-artwork-12.webp",
+    "sha": "4f2949802fba205be3aad2b683c771c0eb288968",
+    "bytes": 80746,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-",
+    "source_path": "artwork-16.webp",
+    "file": "bu6-008-art-artwork-16.webp",
+    "sha": "cde710607cfdc3b26bd52cc5f15f81342432b8e2",
+    "bytes": 51376,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-",
+    "source_path": "artwork-18.webp",
+    "file": "bu6-009-art-artwork-18.webp",
+    "sha": "20e80e8b420f1e3f3d6c582cbd0fe7d031623589",
+    "bytes": 91224,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-",
+    "source_path": "artwork-22.webp",
+    "file": "bu6-010-art-artwork-22.webp",
+    "sha": "c8f701fae51b15bfc6b5c39d9ef127b80738e94e",
+    "bytes": 43448,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-",
+    "source_path": "artwork-23.webp",
+    "file": "bu6-011-art-artwork-23.webp",
+    "sha": "89941c22af9c67959ca408113de62b976c33c8f2",
+    "bytes": 72624,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-",
+    "source_path": "artwork-28.webp",
+    "file": "bu6-012-art-artwork-28.webp",
+    "sha": "bfe06b9f79eeab7bb77a7d1557631d4dd897b637",
+    "bytes": 98022,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-",
+    "source_path": "artwork-32.webp",
+    "file": "bu6-013-art-artwork-32.webp",
+    "sha": "baaf8b48dcfb2899d7dbe3f3d56acab2034625ac",
+    "bytes": 93818,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-",
+    "source_path": "artwork-35.webp",
+    "file": "bu6-014-art-artwork-35.webp",
+    "sha": "59c8fd9670b62d47140a54e38ccfe559124396a5",
+    "bytes": 91752,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-",
+    "source_path": "artwork-37.webp",
+    "file": "bu6-015-art-artwork-37.webp",
+    "sha": "5489e7604b06479f14e9bb21137a9e02f5bd725e",
+    "bytes": 73162,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-",
+    "source_path": "artwork-38.webp",
+    "file": "bu6-016-art-artwork-38.webp",
+    "sha": "42845da6e64ae924fe7a4f6d541f2ab2ff7ed4dc",
+    "bytes": 119198,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-",
+    "source_path": "classical-figure-collage.webp",
+    "file": "bu6-022-art-classical-figure-collage.webp",
+    "sha": "1e3a3fd46dba56e350cf8ddd0f783942f939e1eb",
+    "bytes": 412580,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-",
+    "source_path": "classical-male-study.webp",
+    "file": "bu6-024-art-classical-male-study.webp",
+    "sha": "cc051bde9052a66bd20c2cb441dcb93ef456f694",
+    "bytes": 388952,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-",
+    "source_path": "graphite-couple-study.webp",
+    "file": "bu6-025-art-graphite-couple-study.webp",
+    "sha": "020f97e602d9b2005687cc40599061db82ebcce9",
+    "bytes": 283492,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-",
+    "source_path": "male-anatomy-study.webp",
+    "file": "bu6-026-art-male-anatomy-study.webp",
+    "sha": "4acfbbbc52636d80b1f46ed24a02a34d605d9610",
+    "bytes": 294316,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-",
+    "source_path": "renaissance-figure-study.webp",
+    "file": "bu6-027-art-renaissance-figure-study.webp",
+    "sha": "2d530be8c3c1346b80538740cf040ffd959217cf",
+    "bytes": 500704,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-",
+    "source_path": "sculptors-studio-study.webp",
+    "file": "bu6-028-art-sculptors-studio-study.webp",
+    "sha": "1e150267aea786872452f48f357c246afa994625",
+    "bytes": 425160,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-",
+    "source_path": "sepia-figure-collage.webp",
+    "file": "bu6-029-art-sepia-figure-collage.webp",
+    "sha": "f4709524c735348bd702f46118bf2f4f17db04ab",
+    "bytes": 326414,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-",
+    "source_path": "vintage-graphite-collage.webp",
+    "file": "bu6-030-art-vintage-graphite-collage.webp",
+    "sha": "0fc3f85062e95fec5237ba727291aaf70f643ccd",
+    "bytes": 263976,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-",
+    "source_path": "vintage-sepia-figure-study.webp",
+    "file": "bu6-031-art-vintage-sepia-figure-study.webp",
+    "sha": "211af5071874c9fd05d77f03085d483673ae0cc9",
+    "bytes": 376246,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "New-show-",
+    "source_path": "icon.svg",
+    "file": "bu6-032-new-show-icon.svg",
+    "sha": "75ea6d20d72a184c018e554aebf24bae14c18ccf",
+    "bytes": 577,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "New-product-",
+    "source_path": "after-dark-detail.webp",
+    "file": "bu6-033-new-product-after-dark-detail.webp",
+    "sha": "ef9dc81fa5398349aa4df841050ab4353dcf512f",
+    "bytes": 58080,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "New-product-",
+    "source_path": "atelier-backlit-detail.webp",
+    "file": "bu6-034-new-product-atelier-backlit-detail.webp",
+    "sha": "fc5f8efed75bc7f0644636ceb7ef0ebd3358d23a",
+    "bytes": 247174,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "New-product-",
+    "source_path": "backlit-saree-atelier-sketch.webp",
+    "file": "bu6-035-new-product-backlit-saree-atelier-sketch.webp",
+    "sha": "db7e351cc454bb84ba961e4effe6d1854bd55164",
+    "bytes": 390730,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "New-product-",
+    "source_path": "black-lace-better-together.webp",
+    "file": "bu6-036-new-product-black-lace-better-together.webp",
+    "sha": "159cd2593f8095d85c4759111d3932759aebc94c",
+    "bytes": 141072,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "New-product-",
+    "source_path": "blacked-luxury-campaign-detail.webp",
+    "file": "bu6-037-new-product-blacked-luxury-campaign-detail.webp",
+    "sha": "512442e4b1bc570f04e477749d0ef484c05184eb",
+    "bytes": 105114,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "New-product-",
+    "source_path": "blacked-luxury-campaign.webp",
+    "file": "bu6-038-new-product-blacked-luxury-campaign.webp",
+    "sha": "f7261e69452d7a26c0889d113d2fcad97bfd6928",
+    "bytes": 156266,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "New-product-",
+    "source_path": "blxcked-luxury-night.webp",
+    "file": "bu6-040-new-product-blxcked-luxury-night.webp",
+    "sha": "c29d3a7922e13a6f0d8b52dbb49b72eacd5a8519",
+    "bytes": 172604,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "New-product-",
+    "source_path": "confidence-together-campaign.webp",
+    "file": "bu6-043-new-product-confidence-together-campaign.webp",
+    "sha": "e1f9de5718a5a42358b06e683b1bbb69539b4524",
+    "bytes": 160436,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "New-product-",
+    "source_path": "confidence-together-detail.webp",
+    "file": "bu6-044-new-product-confidence-together-detail.webp",
+    "sha": "66fecaeb3d9b14a6a148a60ede13b2753ca89681",
+    "bytes": 105692,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "New-product-",
+    "source_path": "elegance-after-dark-pink-campaign-detail.webp",
+    "file": "bu6-045-new-product-elegance-after-dark-pink-campaign-detail.webp",
+    "sha": "f4e27f45c20ae25d293528a96b6856fd8f43cd74",
+    "bytes": 123884,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "New-product-",
+    "source_path": "elegance-after-dark-pink-campaign.webp",
+    "file": "bu6-046-new-product-elegance-after-dark-pink-campaign.webp",
+    "sha": "176e466241f98fa2b36c9ac9816d27d6d84bd440",
+    "bytes": 177712,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "New-product-",
+    "source_path": "her-after-dark.webp",
+    "file": "bu6-049-new-product-her-after-dark.webp",
+    "sha": "6a3a7fb5f8143b068292ff4d83b54c80613b96a4",
+    "bytes": 112566,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "New-product-",
+    "source_path": "icon.svg",
+    "file": "bu6-050-new-product-icon.svg",
+    "sha": "955353e3f19cf57ce985a2301cdf51b14412ec9d",
+    "bytes": 302,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "New-product-",
+    "source_path": "image-placeholder.svg",
+    "file": "bu6-051-new-product-image-placeholder.svg",
+    "sha": "8960b0927b588f9aece999f4b8320255b5afa0f0",
+    "bytes": 449,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "New-product-",
+    "source_path": "penis-educational.svg",
+    "file": "bu6-056-new-product-penis-educational.svg",
+    "sha": "0c7940c8c47dcfc0ed1f423d54a11dfef82be1cc",
+    "bytes": 1314,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "New-product-",
+    "source_path": "pink-lace-detail.webp",
+    "file": "bu6-057-new-product-pink-lace-detail.webp",
+    "sha": "2bd9271c6a8aa31a3579d3db816f6012901ebf7c",
+    "bytes": 74170,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "New-product-",
+    "source_path": "stretch-closer-together-detail.webp",
+    "file": "bu6-065-new-product-stretch-closer-together-detail.webp",
+    "sha": "c4e7171134e4d036ffe42eaa573fe34598e94ebc",
+    "bytes": 114556,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "New-product-",
+    "source_path": "stretch-closer-together.webp",
+    "file": "bu6-066-new-product-stretch-closer-together.webp",
+    "sha": "6ee4ad05cd269fb754a1815290ca216e716815d8",
+    "bytes": 184100,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "New-product-",
+    "source_path": "vulva-educational.svg",
+    "file": "bu6-067-new-product-vulva-educational.svg",
+    "sha": "7faef4701a97fcd758daaa2c0845dd94e07d3bb6",
+    "bytes": 1214,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Game-",
+    "source_path": "art-expression-female.webp",
+    "file": "bu6-068-game-art-expression-female.webp",
+    "sha": "6ea6ab3cf021516755242447fd12c5b7b7b02806",
+    "bytes": 16798,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Game-",
+    "source_path": "art-portrait-female.webp",
+    "file": "bu6-070-game-art-portrait-female.webp",
+    "sha": "ef499b1f73bf818155d2945cc215d70e61a43f8b",
+    "bytes": 18012,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Game-",
+    "source_path": "art-portrait-male.webp",
+    "file": "bu6-071-game-art-portrait-male.webp",
+    "sha": "34e6bdcac166da976c17652917625da522bd27de",
+    "bytes": 16440,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Game-",
+    "source_path": "icon.svg",
+    "file": "bu6-072-game-icon.svg",
+    "sha": "e1d143859dbdbafc8f86ade43f58428f66353e52",
+    "bytes": 520,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Riz-",
+    "source_path": "icon.svg",
+    "file": "bu6-093-riz-icon.svg",
+    "sha": "27a0d477d901edd831ef03c9419048184c7866bf",
+    "bytes": 288,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "247117.webp",
+    "file": "bu6-094-art-v2-247117.webp",
+    "sha": "be6f6266c4f7415fcf098b6668c2dd5080bd42c7",
+    "bytes": 798,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "314826.webp",
+    "file": "bu6-095-art-v2-314826.webp",
+    "sha": "e343fed7875eb1c7d4981e5f23153336987e36ca",
+    "bytes": 812,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "435829.webp",
+    "file": "bu6-096-art-v2-435829.webp",
+    "sha": "2d7095b3bf512fd29853ef86e20defc3911d41eb",
+    "bytes": 1414,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "435831.webp",
+    "file": "bu6-097-art-v2-435831.webp",
+    "sha": "1f971d6a37dc9b41d8da97da02e67421fa9e1e31",
+    "bytes": 1500,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "435963.webp",
+    "file": "bu6-098-art-v2-435963.webp",
+    "sha": "e2805a3c61931433c8e0b9de42457e4ab58b73c3",
+    "bytes": 1258,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "435965.webp",
+    "file": "bu6-099-art-v2-435965.webp",
+    "sha": "edc4af4f176b0c6a0f7cbf9f443e6f0b63482050",
+    "bytes": 1736,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "436002.webp",
+    "file": "bu6-100-art-v2-436002.webp",
+    "sha": "69dcbb59d03b78715c08775d62902617af3b667a",
+    "bytes": 1188,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "436003.webp",
+    "file": "bu6-101-art-v2-436003.webp",
+    "sha": "fee94c733f24dc7f81c295071f40c765ac11c852",
+    "bytes": 1038,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "436004.webp",
+    "file": "bu6-102-art-v2-436004.webp",
+    "sha": "a2840740d6f368736f8df3b0f21552cce4e877b9",
+    "bytes": 1346,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "436022.webp",
+    "file": "bu6-103-art-v2-436022.webp",
+    "sha": "4189503a7498c8f46aec92862599bf838a604a81",
+    "bytes": 1074,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "436173.webp",
+    "file": "bu6-104-art-v2-436173.webp",
+    "sha": "f15473ee4a34c39d86726b94418d8a3f394df433",
+    "bytes": 1284,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "437827.webp",
+    "file": "bu6-105-art-v2-437827.webp",
+    "sha": "b5407d97411a963b4dea93d967f3cdf3baf73349",
+    "bytes": 1340,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "459191.webp",
+    "file": "bu6-106-art-v2-459191.webp",
+    "sha": "e534f11eab67fa42af9409a520cc04bc57ae408d",
+    "bytes": 1136,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "64916.webp",
+    "file": "bu6-107-art-v2-64916.webp",
+    "sha": "3483ee99b80e59eef2f3911eaf3b51e5878af624",
+    "bytes": 994,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "app-192.png",
+    "file": "bu6-108-art-v2-app-192.png",
+    "sha": "31540cab4c564cf6b758e08da1041f8b74a53e14",
+    "bytes": 3656,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "app-512.png",
+    "file": "bu6-109-art-v2-app-512.png",
+    "sha": "b02ecffc8aaa0112ce1aacced66f68e812f7cae9",
+    "bytes": 10453,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "charcoal-figure-study-collage.webp",
+    "file": "bu6-110-art-v2-charcoal-figure-study-collage.webp",
+    "sha": "10e606808d2732887433c9d32a10c3289c1300d1",
+    "bytes": 230958,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "classical-atelier-figure-study.webp",
+    "file": "bu6-111-art-v2-classical-atelier-figure-study.webp",
+    "sha": "dae0d4a400754d6222af11644aace63464729961",
+    "bytes": 170574,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "classical-charcoal-two-poses.webp",
+    "file": "bu6-113-art-v2-classical-charcoal-two-poses.webp",
+    "sha": "bfb40b36df7de1c63747684b61195c36969bb078",
+    "bytes": 142706,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "classical-male-anatomy-sheet.webp",
+    "file": "bu6-116-art-v2-classical-male-anatomy-sheet.webp",
+    "sha": "03ef32e9f21f5e80de6ac9fee5e26ebe61e53ba1",
+    "bytes": 152564,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "classical-sculptors-studio.webp",
+    "file": "bu6-117-art-v2-classical-sculptors-studio.webp",
+    "sha": "60acc3855c0736a1c691f9bb4263b673d04011a5",
+    "bytes": 375408,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "classical-triptych-life-drawing.webp",
+    "file": "bu6-118-art-v2-classical-triptych-life-drawing.webp",
+    "sha": "7b768cffcf8f3e899390de462459e7eff35850e8",
+    "bytes": 169006,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "graphite-anatomy-ideas-8-9.webp",
+    "file": "bu6-119-art-v2-graphite-anatomy-ideas-8-9.webp",
+    "sha": "c69b77cfef9b1cf7028f72d64374461ef1ed01c0",
+    "bytes": 194356,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "graphite-couple-figure-study.webp",
+    "file": "bu6-120-art-v2-graphite-couple-figure-study.webp",
+    "sha": "d16c639c5c62ef81e226ed23c5be1278ee91e4ec",
+    "bytes": 300700,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "graphite-figure-study-collage.webp",
+    "file": "bu6-121-art-v2-graphite-figure-study-collage.webp",
+    "sha": "d80257103ac88c0762c65667e67305db5ac1b558",
+    "bytes": 227526,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "monochrome-figure-sketchbook.webp",
+    "file": "bu6-122-art-v2-monochrome-figure-sketchbook.webp",
+    "sha": "34df81b866d340fec31af738ed371084fa7c6843",
+    "bytes": 174156,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "renaissance-figure-study-collage.webp",
+    "file": "bu6-123-art-v2-renaissance-figure-study-collage.webp",
+    "sha": "6d7aaafdd6798b994e3953c62bfb0b8d2dc68e87",
+    "bytes": 450018,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "sepia-classical-figure-study.webp",
+    "file": "bu6-125-art-v2-sepia-classical-figure-study.webp",
+    "sha": "e4de12edff6444c97eee0da1c9ac8fc9d60eed34",
+    "bytes": 341882,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "sepia-female-figure-study.webp",
+    "file": "bu6-126-art-v2-sepia-female-figure-study.webp",
+    "sha": "c7dbdf97317353b67f4e04ab51b622d906fc5680",
+    "bytes": 297874,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
+  },
+  {
+    "repo": "Art-v2-",
+    "source_path": "vintage-graphite-figure-sheet.webp",
+    "file": "bu6-128-art-v2-vintage-graphite-figure-sheet.webp",
+    "sha": "669db1894a376e7da289530e5456f45317751100",
+    "bytes": 155708,
+    "review": "visually reviewed for catalogue or educational archive; publication rights not independently verified"
   }
 ]

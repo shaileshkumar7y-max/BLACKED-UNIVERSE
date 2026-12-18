@@ -1,0 +1,29 @@
+(()=>{'use strict';
+const $=id=>document.getElementById(id),keys={profile:'bu6-profile',cart:'bu23-bag',wishes:'bu23-saved',briefs:'bu45-briefs'},cats=['All','Lace','Everyday','Signature','Modest','Heritage','Art'],items=[...products,...art];
+const read=(k,f)=>{try{return JSON.parse(localStorage.getItem(k))??f}catch{return f}},write=(k,v)=>{localStorage.setItem(k,JSON.stringify(v))};
+const text=(id,v)=>$(id).textContent=v;
+const str=(x,n)=>typeof x==='string'&&x.length<=n;
+function clean(d){if(!d||typeof d!=='object'||!d.profile||!str(d.profile.name,60)||!cats.includes(d.profile.collection)||!Array.isArray(d.cart)||d.cart.length>80||!Array.isArray(d.wishes)||d.wishes.length>200||!Array.isArray(d.briefs)||d.briefs.length>30)throw Error('Invalid backup format.');
+const cart=d.cart.filter(x=>x&&products.some(p=>p.id===x.id&&p.sizes.includes(x.size))).map(x=>({id:x.id,size:x.size}));
+const wishes=[...new Set(d.wishes.filter(x=>items.some(p=>p.id===x)))];
+const briefs=d.briefs.filter(x=>x&&[['title',70],['collection',80],['style',80],['format',80],['ref',100],['prompt',5000]].every(([k,n])=>str(x[k],n))&&/^[a-zA-Z0-9_-]+\.webp$/.test(x.ref)).map(x=>Object.fromEntries(['title','collection','style','format','ref','prompt'].map(k=>[k,x[k]])));
+return {profile:{name:d.profile.name,collection:d.profile.collection},cart,wishes,briefs}}
+const raw=()=>({profile:read(keys.profile,{name:'',collection:'All'}),cart:read(keys.cart,[]),wishes:read(keys.wishes,[]),briefs:read(keys.briefs,[])});
+function data(){try{return clean(raw())}catch{return {profile:{name:'',collection:'All'},cart:[],wishes:[],briefs:[]}}}
+function apply(d){d=clean(d);for(const k in keys)write(keys[k],d[k]);render()}
+function render(){const d=data();$('displayName').value=d.profile.name;$('collection').value=d.profile.collection;$('activity').replaceChildren();for(const [label,n] of [['Saved items',d.wishes.length],['Shortlist',d.cart.length],['Briefs',d.briefs.length],['Local points',Number(read('bu45-progress',{}).points)||0]]){const div=document.createElement('div'),b=document.createElement('b');b.textContent=n;div.append(label,b);$('activity').append(div)}}
+render();$('profileForm').onsubmit=e=>{e.preventDefault();try{write(keys.profile,{name:$('displayName').value.trim(),collection:$('collection').value});text('profileStatus','Saved on this device.')}catch{ text('profileStatus','Storage unavailable.')}};
+$('export').onclick=()=>{const u=URL.createObjectURL(new Blob([JSON.stringify(data(),null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=u;a.download='BLACKED-UNIVERSE-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),3000);text('backupStatus','Export prepared.')};
+$('import').onchange=async()=>{const f=$('import').files[0];if(!f)return;try{if(f.size>262144)throw Error('Backup too large.');const d=clean(JSON.parse(await f.text()));if(confirm('Replace device profile, saved items, shortlist and briefs with this backup?')){apply(d);text('backupStatus','Backup restored.')}}catch(e){text('backupStatus',e.message)}finally{$('import').value=''}};
+$('clear').onclick=()=>{if(!confirm('Clear profile, saved items, shortlist, briefs and local game progress on this device?'))return;for(const k of [...Object.values(keys),'bu45-progress','bu45-lastShow'])localStorage.removeItem(k);render();text('backupStatus','Device data cleared. Cloud data unchanged.')};
+let me=null,connected=false,revision=0;
+async function api(path,method='GET',body){const r=await fetch('api/'+path,{method,credentials:'same-origin',cache:'no-store',headers:{Accept:'application/json',...(method!=='GET'?{'Content-Type':'application/json'}:{})},...(body!==undefined?{body:JSON.stringify(body)}:{})});if(!(r.headers.get('content-type')||'').includes('application/json'))throw Error('Account service unavailable.');const d=await r.json();if(!r.ok)throw Error(d.error||'Request failed.');return d}
+function show(){text('connection',connected?'Secure account service connected':'Device-only mode · Cloud service not connected');$('authForm').hidden=!connected||!!me;$('signedIn').hidden=!connected||!me;text('serviceExplanation',connected?'Account state can be saved and restored manually.':'GitHub Pages has no account server. Local profile and backup work now; deploy the included backend on an HTTPS host to enable login and cloud sync.');if(me)text('signedUser','Signed in as '+me.username)}
+const run=fn=>async()=>{try{await fn()}catch(e){text('authStatus',e.message)}};
+$('authForm').onsubmit=async e=>{e.preventDefault();try{const r=await api(e.submitter.value,'POST',{username:$('username').value.trim(),password:$('password').value});me=r.user;revision=(await api('state')).revision;$('authForm').reset();show();text('authStatus','Signed in. Choose save or restore.')}catch(err){text('authStatus',err.message)}};
+$('syncUp').onclick=run(async()=>{const r=await api('state','PUT',{revision,data:data()});revision=r.revision;text('authStatus','Cloud data saved.')});
+$('syncDown').onclick=run(async()=>{if(!confirm('Replace device data with this account backup?'))return;const r=await api('state');apply(r.data);revision=r.revision;text('authStatus','Cloud data restored.')});
+$('signOut').onclick=run(async()=>{await api('logout','POST',{});me=null;show();text('authStatus','Signed out.')});
+$('deleteAccount').onclick=run(async()=>{if(!confirm('Permanently delete cloud account, including stored data?'))return;await api('account','DELETE',{password:$('deletePassword').value});$('deletePassword').value='';me=null;show();text('authStatus','Cloud account deleted.')});
+(async()=>{try{if(location.hostname.endsWith('.github.io')||location.protocol==='file:')throw Error('Static');const r=await api('session');connected=true;me=r.user;if(me)revision=(await api('state')).revision}catch{}finally{show()}})();
+})();
