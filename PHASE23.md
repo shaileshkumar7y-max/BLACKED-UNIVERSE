@@ -1,8 +1,7 @@
-# BLACKED UNIVERSE — Phase 2–3
-Implemented seven real relative-route pages: Home, Shop, Art, Explore, Saved, Fit & care, Image credits. Browser-native static implementation for direct GitHub Pages deployment (no build step), instead of initially proposed Svelte build. Source design can migrate later.
-- 10 editorial fashion concepts with search, category/sort, product details, local wishlist and size shortlist.
-- 10 art records with search/categories/sort, fullscreen-style dialog, zoom, previous/next and museum record links where applicable.
-- 21 unique visually selected image files, byte/SHA verified against source inventory; some museum thumbnails are only 100px. Rights not independently confirmed. Remaining images have not been reviewed/migrated.
-- Existing 248-file inventory and roadmap preserved. Other modules marked planned.
-- No live payments, verified prices, stock, account or actual orders; local shortlist only.
-- Personal preferences stored on this device only.
+# BLACKED UNIVERSE — Phase 2–3 expanded release
+- Seven real relative-route pages: Home, Shop, Art, Explore, Saved, Fit & care, Image credits.
+- 11 fashion campaign concepts with search, sort, filters, product detail image switching, local wishlist and size shortlist.
+- 33 artwork records with search, category controls, pagination, fullscreen-style viewer, zoom and previous/next navigation.
+- 53 visually selected unique source images; 32 additions in this milestone. Exact source hashes validated; source credits maintained in phase23-assets.json. Some museum references are only 100px thumbnails. Legal rights not independently confirmed; remaining assets have not been migrated.
+- Static frontend with no build requirement for GitHub Pages, instead of the proposed Svelte setup. No live checkout, confirmed pricing or stock. Device-local saved preferences.
+- Source repositories and Phase 1 roadmap retained. Games, show and rewards remain Phase 4. AI features remain Phase 5.
